@@ -1,0 +1,12 @@
+# नीति खबर (Niti Khabar)
+
+> नीति खबर एक हिंदी न्यूज़ वेबसाइट है, जो ताज़ा हिंदी खबरें और सरकारी खबरें (PIB सहित) आसान भाषा में देती है।
+
+## मुख्य पेज
+- [होम पेज](https://nitikhabar.online/): ताज़ा हिंदी खबरें
+- [सरकारी खबर](https://nitikhabar.online/category/sarkari-khabar/): सरकारी योजनाओं और घोषणाओं की खबरें
+- [PIB खबरें](https://nitikhabar.online/tag/pib/): PIB से जुड़ी खबरें
+- [आर्काइव](https://nitikhabar.online/archive/): सभी खबरों का आर्काइव
+
+## साइटमैप
+- [Sitemap](https://nitikhabar.online/sitemap.xml)
